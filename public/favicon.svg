@@ -1,5 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
-  <g transform="translate(4,4) scale(1)" stroke="#C5A059" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
-  </g>
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5D078"/>
+      <stop offset="100%" stop-color="#8B6914"/>
+    </linearGradient>
+  </defs>
+  <!-- Tiny isometric cube favicon -->
+  <polygon points="16,4 24,8.5 16,13 8,8.5" fill="#C9A84C"/>
+  <polygon points="8,8.5 16,13 16,22 8,17.5" fill="#8B6014"/>
+  <polygon points="16,13 24,8.5 24,17.5 16,22" fill="#A8761E"/>
+  <!-- top dot -->
+  <circle cx="16" cy="4" r="1.5" fill="#F5D078"/>
 </svg>
